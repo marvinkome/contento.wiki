@@ -1,0 +1,1 @@
+Hi, Welcome to Contento. A content platform that manages texts for your static sites. This wiki runs your through setting up a project on Contento, adding contents and using the Contento API to get your content.
