@@ -1,4 +1,4 @@
-Contento comes with a REST API for fetching data to send to your users on your apps or websites. The API is accessible at [https://api.mycontento.com/cdn](https//api.mycontento.com/cdn)* and content is delivered in JSON.
+Contento comes with a REST API for fetching data to send to your users on your apps or websites. The API is accessible at [https://api.mycontento.com/cdn](https://api.mycontento.com/cdn)* and content is delivered in JSON.
 
 *Though we use the word "CDN" we currently don't use CDNs
 
