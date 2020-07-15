@@ -4,7 +4,7 @@ Contento comes with a REST API for fetching data to send to your users on your a
 
 ## Authorization
 
-All requests coming to the API needs to have an access token. You can use put the access token in the `Authorization` header. To get an access token visit your site settings and click the option to get an access token. Creating a new access token automatically revokes the previous ones so store this token safely and it can be used for all your apps or websites.
+All requests coming to the API needs to have an access token. You can use put the access token in the `Authorization` header. To get an access token visit your site settings and click the option to "invalidate and generate a new key". Creating a new access token automatically revokes the previous ones so store this token safely and it can be used for all your apps or websites.
 
 ## Rate limiting
 
@@ -16,7 +16,7 @@ Currently, only basics APIs are supported.
 
 ### Get site information
 
-`GET https://api.mycontento.com/cdn/sites/:siteid`
+`GET https://api.mycontento.com/api/cdn/sites/:siteid`
 
 returns
 ```
@@ -34,7 +34,7 @@ returns
 
 ### Get all pages in a site
 
-`GET https://api.mycontento.com/cdn/sites/:siteid/pages`
+`GET https://api.mycontento.com/api/cdn/sites/:siteid/pages`
 
 returns
 ```
@@ -74,7 +74,7 @@ returns
 
 ### Get content in a page
 
-`GET https://api.mycontento.com/cdn/sites/:siteid/pages/:page_slug`
+`GET https://api.mycontento.com/api/cdn/sites/:siteid/pages/:page_slug`
 
 returns
 ```
